@@ -1,0 +1,15 @@
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\bin\Debug\net6.0\704. Binary Search.exe
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\bin\Debug\net6.0\704. Binary Search.deps.json
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\bin\Debug\net6.0\704. Binary Search.runtimeconfig.json
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\bin\Debug\net6.0\704. Binary Search.dll
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\bin\Debug\net6.0\704. Binary Search.pdb
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\obj\Debug\net6.0\704. Binary Search.csproj.AssemblyReference.cache
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\obj\Debug\net6.0\704. Binary Search.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\obj\Debug\net6.0\704. Binary Search.AssemblyInfoInputs.cache
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\obj\Debug\net6.0\704. Binary Search.AssemblyInfo.cs
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\obj\Debug\net6.0\704. Binary Search.csproj.CoreCompileInputs.cache
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\obj\Debug\net6.0\704. Binary Search.dll
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\obj\Debug\net6.0\refint\704. Binary Search.dll
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\obj\Debug\net6.0\704. Binary Search.pdb
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\obj\Debug\net6.0\704. Binary Search.genruntimeconfig.cache
+C:\Users\iku\Desktop\LeetCode C#\704. Binary Search\704. Binary Search\obj\Debug\net6.0\ref\704. Binary Search.dll
