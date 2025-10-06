@@ -1,0 +1,15 @@
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\bin\Debug\net6.0\1223. Dice Roll Simulation.exe
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\bin\Debug\net6.0\1223. Dice Roll Simulation.deps.json
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\bin\Debug\net6.0\1223. Dice Roll Simulation.runtimeconfig.json
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\bin\Debug\net6.0\1223. Dice Roll Simulation.dll
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\bin\Debug\net6.0\1223. Dice Roll Simulation.pdb
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\obj\Debug\net6.0\1223. Dice Roll Simulation.csproj.AssemblyReference.cache
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\obj\Debug\net6.0\1223. Dice Roll Simulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\obj\Debug\net6.0\1223. Dice Roll Simulation.AssemblyInfoInputs.cache
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\obj\Debug\net6.0\1223. Dice Roll Simulation.AssemblyInfo.cs
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\obj\Debug\net6.0\1223. Dice Roll Simulation.csproj.CoreCompileInputs.cache
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\obj\Debug\net6.0\1223. Dice Roll Simulation.dll
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\obj\Debug\net6.0\refint\1223. Dice Roll Simulation.dll
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\obj\Debug\net6.0\1223. Dice Roll Simulation.pdb
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\obj\Debug\net6.0\1223. Dice Roll Simulation.genruntimeconfig.cache
+C:\Users\iku\Desktop\LeetCode C#\1223. Dice Roll Simulation\1223. Dice Roll Simulation\obj\Debug\net6.0\ref\1223. Dice Roll Simulation.dll
